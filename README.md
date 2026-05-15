@@ -2,6 +2,7 @@
   <a href="README.md">English</a> |
   <a href="./doc/README-CN.md">简体中文</a>
 </p>
+[![Works with SKIA](https://skia.ca/badge/works-with-skia.svg)](https://docs.skia.ca/integrations/cursor)
 
 This is the repository for the Chatbox Community Edition, open-sourced under the GPLv3 license.
 
